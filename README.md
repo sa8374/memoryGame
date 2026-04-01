@@ -43,7 +43,15 @@ python -m http.server 8080
 # http://localhost:8080
 ```
 
+## Техническое задание
+
+Полное ТЗ на разработку игры доступно в файле [spec.md](./spec.md).
+
 ## Стандарты кодирования
+
+Проект следует общим стандартам кодирования, описанным в:
+- [CONTRIBUTING.md](../CONTRIBUTING.md) — процесс разработки и коммиты
+- [STYLEGUIDE.md](../STYLEGUIDE.md) — стиль кода и форматирование
 
 ### Структура проекта
 ```
@@ -53,45 +61,3 @@ game/
 ├── README.md           # Документация проекта
 └── .git/              # Git репозиторий
 ```
-
-### Именование файлов
-- Используйте kebab-case для имен файлов: `my-file.js`, `game-logic.js`
-- HTML файлы: `index.html`, `about.html`
-- JavaScript файлы: `main.js`, `utils.js`, `game-logic.js`
-- CSS файлы: `styles.css`, `game-styles.css`
-
-### HTML правила
-- Используйте двойные кавычки для атрибутов: `class="card"`
-- Порядок атрибутов: `id`, `class`, `data-*`, `src`, `alt`, `href`, `title`
-- Всегда добавляйте `alt` для изображений
-
-### JavaScript правила
-- Используйте строгий режим: `'use strict';`
-- Объявляйте переменные с помощью `const` и `let`
-- Избегайте `var`
-- Используйте camelCase для имен переменных и функций
-- Функции-конструкторы - PascalCase: `function GameBoard()`
-- Обычные функции - camelCase: `function shuffleCards()`
-
-### CSS правила
-- Используйте kebab-case для классов: `.game-board`, `.card-front`
-- Избегайте ID для стилей, используйте классы
-- Порядок свойств: позиционирование, блочная модель, типографика, визуальные
-
-### Git коммиты
-- Используйте англоязычные сообщения коммитов
-- Формат: `[тип]: краткое описание`
-- Типы: `feat`, `fix`, `docs`, `style`, `refactor`, `test`, `chore`
-
-**Примеры коммитов:**
-```
-feat: add card flip animation
-fix: correct card matching logic
-docs: update README with installation instructions
-style: format code according to infostyle
-```
-
-### Тестирование
-- Проверяйте игру в разных браузерах
-- Тестируйте на мобильных устройствах
-- Проверяйте accessibility (доступность)
